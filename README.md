@@ -1,3 +1,24 @@
+# Arabic Speaker Separation (Graduation Project)
+
+Graduation project at Damascus University (2024–2025): adapting TDANet,
+a speech separation model trained on English, to separate two overlapping Arabic voices.
+
+This repo is the base code I worked on. The Arabic dataset, preprocessing scripts
+and fine-tuned weights stayed with the team and are not included here.
+
+## My part
+- Reviewed research papers and compared them with our approach (like SudoRM-RF).
+- Summarized the PyTorch functions we needed for audio processing.
+- Collected, cleaned and organized the Arabic dataset.
+- Trained the model for a set number of epochs and compared results with the team (SDR, SDRi).
+
+## Credit
+Based on the official TDANet implementation by Kai Li, Runxuan Yang and Xiaolin Hu (ICLR 2023):
+https://github.com/JusperLee/TDANet. Licensed under Apache 2.0.
+
+---
+*The original README of TDANet follows below.*
+
 # An efficient encoder-decoder architecture with top-down attention for speech separation
 
 [![PWC](https://img.shields.io/endpoint.svg?url=https://paperswithcode.com/badge/an-efficient-encoder-decoder-architecture/speech-separation-on-libri2mix)](https://paperswithcode.com/sota/speech-separation-on-libri2mix?p=an-efficient-encoder-decoder-architecture) [![PWC](https://img.shields.io/endpoint.svg?url=https://paperswithcode.com/badge/an-efficient-encoder-decoder-architecture/speech-separation-on-wham)](https://paperswithcode.com/sota/speech-separation-on-wham?p=an-efficient-encoder-decoder-architecture)
